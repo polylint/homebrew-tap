@@ -9,6 +9,13 @@ class Adrlint < Formula
   version "0.5.4"
   license "MIT"
 
+  bottle do
+    root_url "https://github.com/polylint/adrlint/releases/download/v0.5.4"
+    sha256 cellar: :any_skip_relocation, arm64_linux: "4042a387efa7638e4b6d3ce8ac53f827f4a890498dc90f16004c3915e6267d54"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "275d07fff42eac26f0dd7d3fa6a20a10f07d7a3a9f13f7edea701db2db1371d9"
+    sha256 cellar: :any_skip_relocation, x86_64_linux: "1cc7596fc3234694d986dbca7c54f0721628f415bf1a7249fcafacc0c8a17216"
+  end
+
   on_macos do
     on_arm do
       url "https://github.com/polylint/adrlint/releases/download/v#{version}/adrlint-aarch64-apple-darwin.tar.gz"
