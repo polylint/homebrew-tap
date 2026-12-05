@@ -5,21 +5,14 @@
 class Polylint < Formula
   desc "Universal polyglot linter and formatter"
   homepage "https://github.com/polylint/polylint"
-  version "0.37.0"
+  version "0.37.1"
   license "MIT"
-
-  bottle do
-    root_url "https://github.com/polylint/polylint/releases/download/v0.37.0"
-    sha256 cellar: :any_skip_relocation, arm64_linux: "4cb7288762215b908520f97cda438c0305a46c3e3bd74df12aadb7ee4d0b9be3"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "db51678a749478ccf1072e60f4f3d64621616787661b5f7dd4f9d527b23c3aed"
-    sha256 cellar: :any_skip_relocation, x86_64_linux: "a3a8a51cd60f2ed074ba80d8f44f0d42c57ecc8ce776919d780efe814958ce08"
-  end
 
   # Homebrew validates the stable URL even on platforms excluded by requirements, so the macOS
   # archive stays at class scope. Intel macOS is not shipped (ADR 0046): `depends_on arch: :arm64`
   # refuses it with an accurate message. Check with `brew readall --os=all --arch=all polylint/tap`.
-  url "https://github.com/polylint/polylint/releases/download/v0.37.0/poly-0.37.0-aarch64-apple-darwin.tar.gz"
-  sha256 "2ef7b86f50e20f64bfbbda070fadbf3d087c3e6e104d15cd44fd3a8ca044b433"
+  url "https://github.com/polylint/polylint/releases/download/v0.37.1/poly-0.37.1-aarch64-apple-darwin.tar.gz"
+  sha256 "37039216b2aa2037a2e6e2919067c62ad46063e22da7b123dc2893022b2adefb"
 
   on_macos do
     depends_on arch: :arm64
@@ -27,13 +20,13 @@ class Polylint < Formula
 
   on_linux do
     on_arm do
-      url "https://github.com/polylint/polylint/releases/download/v0.37.0/poly-0.37.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "e32b7e24b1120b40b6ea433ff568754d2f9b1969db7767ee12303a640fdd361e"
+      url "https://github.com/polylint/polylint/releases/download/v0.37.1/poly-0.37.1-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "5c880a89a330ffc8d42daf43bfe50af1813deb0a749d96fd47fce6b832afc063"
     end
 
     on_intel do
-      url "https://github.com/polylint/polylint/releases/download/v0.37.0/poly-0.37.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "b1d1874a9db843b21353673cc8907d7410125e3ac8bb4a50df002d886bbe02ad"
+      url "https://github.com/polylint/polylint/releases/download/v0.37.1/poly-0.37.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "fc45081c1b390e54cb2524aff77ef314518da5705ac6192234b06360db52db5d"
     end
   end
 
