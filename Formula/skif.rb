@@ -5,18 +5,18 @@
 class Skif < Formula
   desc "Fast dependency linter for JavaScript and TypeScript monorepos"
   homepage "https://github.com/polylint/skif"
-  version "0.9.4"
+  version "0.9.5"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/polylint/skif/releases/download/v0.9.4/skif-aarch64-apple-darwin.tar.gz"
-      sha256 "a2a3d3e22c46df4bf7d89e38355dc3d83623e2bde4e2ce53f4a4cd47ccea09a4"
+      url "https://github.com/polylint/skif/releases/download/v0.9.5/skif-aarch64-apple-darwin.tar.gz"
+      sha256 "8efa5c0f1e5e2a652f151f3ac4136b08a0d70767e1431d960bad54affe4faff2"
     end
 
     on_intel do
-      url "https://github.com/polylint/skif/releases/download/v0.9.4/skif-x86_64-apple-darwin.tar.gz"
-      sha256 "6181b69850fa80acea96062e603411841c91f15746aa106557fffbf34d3684ff"
+      url "https://github.com/polylint/skif/releases/download/v0.9.5/skif-x86_64-apple-darwin.tar.gz"
+      sha256 "82073d129bd9a9a62515162d6bfe2f1382881cbe534d8832af25b24f512290b6"
     end
   end
 
@@ -26,21 +26,21 @@ class Skif < Formula
     glibc_ok = OS.linux? && OS::Linux::Glibc.system_version >= Version.new("2.34")
     on_arm do
       if glibc_ok
-        url "https://github.com/polylint/skif/releases/download/v0.9.4/skif-aarch64-unknown-linux-gnu.tar.gz"
-        sha256 "b6e562d598cf5cb841e97275f4f5c20c1edf3be35b6d1473f7a12fb341196b82"
+        url "https://github.com/polylint/skif/releases/download/v0.9.5/skif-aarch64-unknown-linux-gnu.tar.gz"
+        sha256 "789f093d2ba7b502a40e6fb85fee4d53993ecad14b2aaffaf6212f6071fd03fc"
       else
-        url "https://github.com/polylint/skif/releases/download/v0.9.4/skif-aarch64-unknown-linux-musl.tar.gz"
-        sha256 "ac5bade5da88a093a4b574fc1eb7a6e3a0848e7cc6be7b927f1bbafcfceead15"
+        url "https://github.com/polylint/skif/releases/download/v0.9.5/skif-aarch64-unknown-linux-musl.tar.gz"
+        sha256 "d87074fc13da8b75ca5519a69d02aebd443183af99602aeb632bbcd8bd25a40e"
       end
     end
 
     on_intel do
       if glibc_ok
-        url "https://github.com/polylint/skif/releases/download/v0.9.4/skif-x86_64-unknown-linux-gnu.tar.gz"
-        sha256 "f2a9f453788232576510c845f79dfd51215a0c9d271d12dc32c107a5e6b3e3c6"
+        url "https://github.com/polylint/skif/releases/download/v0.9.5/skif-x86_64-unknown-linux-gnu.tar.gz"
+        sha256 "26d9e36fbae637e8dc7629301ab08d9542072135add067351debc468c3d12b47"
       else
-        url "https://github.com/polylint/skif/releases/download/v0.9.4/skif-x86_64-unknown-linux-musl.tar.gz"
-        sha256 "c93ab7ee4d38f404af8e8fcd6bf1cddc4d5d24481428e5f8187afd9bdcdc5775"
+        url "https://github.com/polylint/skif/releases/download/v0.9.5/skif-x86_64-unknown-linux-musl.tar.gz"
+        sha256 "c6c8db5ec1867723335fa3c67808eac245ae84d4f3a64dd184e2d302d0f8ad16"
       end
     end
   end
