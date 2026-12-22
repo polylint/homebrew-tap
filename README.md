@@ -1,3 +1,10 @@
+<!-- markdownlint-disable MD033 MD041 -->
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/polylint/.github/main/profile/assets/banner.svg" alt="polylint" width="820">
+
+</div>
+
 # polylint/homebrew-tap
 
 [Homebrew](https://brew.sh) formulae for the [polylint](https://github.com/polylint) tools, for macOS and Linux.
