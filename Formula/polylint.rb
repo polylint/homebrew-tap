@@ -8,6 +8,13 @@ class Polylint < Formula
   version "0.39.0"
   license "MIT"
 
+  bottle do
+    root_url "https://github.com/polylint/polylint/releases/download/v0.39.0"
+    sha256 cellar: :any_skip_relocation, arm64_linux: "cadd066133c2829f20ec0485870ea495cbd206f1c3fb0b6ba62733b74e9f7c1a"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "e0798191e4e12368ce9ea6b083466a173bce632e540e4370138170c87ddc0f47"
+    sha256 cellar: :any_skip_relocation, x86_64_linux: "7ba603d8babbcf94ef060bd6580c23271c4d5560ea6e67f8ca1d821e07c94220"
+  end
+
   # Homebrew validates the stable URL even on platforms excluded by requirements, so the macOS
   # archive stays at class scope. Intel macOS is not shipped (ADR 0046): `depends_on arch: :arm64`
   # refuses it with an accurate message. Check with `brew readall --os=all --arch=all polylint/tap`.
