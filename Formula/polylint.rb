@@ -11,6 +11,7 @@ class Polylint < Formula
   bottle do
     root_url "https://github.com/polylint/polylint/releases/download/v0.40.0"
     sha256 cellar: :any_skip_relocation, arm64_linux: "37a8b2a4e58ec0249b6705b792a53fe0b186fba5d9be82834ce25383d7fa90c2"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "5e74a31f69e407e2144cb918750bfa6afa68c93ed7d73d8a1f4f3bae8e6b70db"
     sha256 cellar: :any_skip_relocation, x86_64_linux: "1c5816ffd01339107bf1de7de2c13f73b5f64d63321e251b9a7fd5b36acdcefa"
   end
 
