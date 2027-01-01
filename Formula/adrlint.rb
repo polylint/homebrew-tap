@@ -6,37 +6,30 @@
 class Adrlint < Formula
   desc "Lint and format MADR architecture decision records"
   homepage "https://github.com/polylint/adrlint"
-  version "0.5.5"
+  version "0.6.0"
   license "MIT"
-
-  bottle do
-    root_url "https://github.com/polylint/adrlint/releases/download/v0.5.5"
-    sha256 cellar: :any_skip_relocation, arm64_linux: "ec2ac888320f8eea1a225e0f25597310844be0e552f3931ecc07e1f6b1d47d07"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "1a2cf5458f75659fb9743f1dce902a78f7db8e6361026ca9faab5a4a94ded53d"
-    sha256 cellar: :any_skip_relocation, x86_64_linux: "712b1c7c64fb4d8147ac26ba684559a2adde6b6a55d7aa3686ba892436f0201c"
-  end
 
   on_macos do
     on_arm do
       url "https://github.com/polylint/adrlint/releases/download/v#{version}/adrlint-aarch64-apple-darwin.tar.gz"
-      sha256 "ae71591a7ccb38760bbc7ddf60e66e526314bd6fe4da15f1b5a44e20e602b474"
+      sha256 "a8dfe05d7a9313570e216fadee70a9751efa4e848064dc7324137d46faded3e8"
     end
 
     on_intel do
       url "https://github.com/polylint/adrlint/releases/download/v#{version}/adrlint-x86_64-apple-darwin.tar.gz"
-      sha256 "f08f3274196ed728f2c2996149821b1889788f9a920e250e9d94bf080c24a5cc"
+      sha256 "29beaf212ca8ed7dc30b40bbfbb0d58003d8965bd42cea5dc5a9886248dfede2"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/polylint/adrlint/releases/download/v#{version}/adrlint-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "f9b2a04fdf129f11e689353c9d6012169873c7bdfc21c9fd00884261a305fbeb"
+      sha256 "8158619c61e44caab5af652e1e7f9b5cebfa414f9db99628c4928e1a4a27760e"
     end
 
     on_intel do
       url "https://github.com/polylint/adrlint/releases/download/v#{version}/adrlint-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "68118ffb15a2557784d3ed90c282b6e8d5e47d71cd8b101909f07530f6f2572d"
+      sha256 "08d2949504a84f201be4ab4b610a4f98321d2468a5319d5b9bcb680ffbff2f87"
     end
   end
 
