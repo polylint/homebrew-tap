@@ -8,6 +8,13 @@ class Skif < Formula
   version "0.9.6"
   license "MIT"
 
+  bottle do
+    root_url "https://github.com/polylint/skif/releases/download/v0.9.6"
+    sha256 cellar: :any_skip_relocation, arm64_linux: "628fcc2ad836526c6389263843a1a721902f3785d9245d2cfc2fdd48e660fc85"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "0f555211ac5aa00a3b018ed72ad4e29290f96e8bd840fe0416272039c1b91cca"
+    sha256 cellar: :any_skip_relocation, x86_64_linux: "b6fef19982e8d27878dd254d9c7b0e381c15136b95ae4ce259cf1de97a866d29"
+  end
+
   on_macos do
     on_arm do
       url "https://github.com/polylint/skif/releases/download/v0.9.6/skif-aarch64-apple-darwin.tar.gz"
