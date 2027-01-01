@@ -7,6 +7,13 @@ class Uncomment < Formula
   version "3.13.0"
   license "MIT"
 
+  bottle do
+    root_url "https://github.com/polylint/uncomment/releases/download/v3.13.0"
+    sha256 cellar: :any_skip_relocation, arm64_linux: "69ee54d165f4573da31a7343a56d8c92d65ca59e9bd8c892973393066906d83b"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "f1325953b53479abcc1a1e8945769705a0568aa35094e6fe3d402403b502ece9"
+    sha256 cellar: :any_skip_relocation, x86_64_linux: "2c051bedd4e06facb74a9edce570ec9671eeacb0bad9b3dee83890eb88abe110"
+  end
+
   on_macos do
     on_arm do
       url "https://github.com/polylint/uncomment/releases/download/v#{version}/uncomment-aarch64-apple-darwin.tar.gz"
